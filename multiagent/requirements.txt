@@ -1,0 +1,4 @@
+fastapi==0.115.5
+uvicorn==0.32.1
+autogen-agentchat==0.4.9
+autogen-ext[ollama]==0.4.9
