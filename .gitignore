@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.local
+
+# Development docs
+CLAUDE.md
+PLAN.md
+draft.md
+architecture.drawio
+
+# Test/demo files
+*.pdf
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Claude Code
+.claude/
+
+# Go
+backend/tmp/
+backend/*.exe
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# Python
+multiagent/.venv/
+multiagent/__pycache__/
+multiagent/agents/__pycache__/
+**/*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
